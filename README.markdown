@@ -1,4 +1,4 @@
-# HealthCareCentral Database
+# Health Care Central Database
 
 **A Complete SQL Server Healthcare Management System**
 
@@ -119,7 +119,7 @@ erDiagram
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/yourusername/HealthCareCentral.git
+   git clone https://github.com/NelaniMaluka/HealthCareCentralDB.git
    cd HealthCareCentral
    ```
 
@@ -208,21 +208,17 @@ END CATCH;
 ```
 /HealthCareCentral
 ├── HealthCareCentral.sql          -- Complete setup script
-├── README.md                      -- This file
-├── ERD.png (optional)             -- Visual diagram
-└── queries/
-    ├── Sample_Queries.sql
-    └── Monitoring_Queries.sql
+└── README.md                      -- This file
 ```
 
 ---
 
 ## License
 
-This project is **open source** and released under the **MIT License**.  
-Feel free to use, modify, and learn from it!
+This project is released under the **MIT License**.
 
 ---
 
 **Built with care using SQL Server & T-SQL**  
-A strong portfolio project for SQL developers, backend engineers, and data professionals.
+
+<img src="https://github.com/NelaniMaluka/HealthCareCentralDB/blob/main/Screenshot.png" alt="Home Screen" width="900"/>
