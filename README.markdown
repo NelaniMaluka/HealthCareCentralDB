@@ -207,8 +207,9 @@ END CATCH;
 
 ```
 /HealthCareCentral
-├── HealthCareCentral.sql          -- Complete setup script
-└── README.md                      -- This file
+├── HealthCareCentralDB.sql          -- Complete setup script
+├── README.md                      -- This file
+└── Screenshot.png                 -- querry results image
 ```
 
 ---
